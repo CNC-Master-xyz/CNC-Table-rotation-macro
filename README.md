@@ -61,3 +61,13 @@ For each active work offset (X, Y, Z) and rotation axis center **R** (controller
 G65 P5555  A90.  C30.  H54  X0.  Y0.  Z0.
 
 (After call, G59 is written and activated by the macro)
+
+---
+
+## Before you use it
+
+These macros write work offsets. A wrong rotation centre or a wrong sign moves the datum, and the next tool goes where the old datum was not. Enter the rotation centres of your own machine, run the macro once without a part, and compare the written offset with a value you calculated by hand.
+
+## Licence
+
+MIT, see [LICENSE](LICENSE).
